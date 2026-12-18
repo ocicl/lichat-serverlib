@@ -4,7 +4,7 @@ Tools to help build a conforming server for the Lichat chat protocol
 
 |---------+---------------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/lichat-serverlib.git |
-| commit  | f8c0cc9                                                 |
+| commit  | 20587d5                                                 |
 | systems | lichat-serverlib                                        |
 |---------+---------------------------------------------------------|
    
